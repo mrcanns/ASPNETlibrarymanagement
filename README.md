@@ -90,8 +90,10 @@ dotnet add package Microsoft.EntityFrameworkCore.Design
 ### 1️⃣ Projeyi klonla
 
 ```bash
-git clone https://github.com/kullaniciadi/projeadi.git
-cd projeadi
+git clone https://github.com/mrcanns/ASPNETlibrarymanagement.git
+zipten çıkartın
+cd kutuphaneyonetimionpuan
+cd kutuphaneyonetimionpuan
 ```
 
 ---
